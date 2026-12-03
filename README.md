@@ -37,7 +37,8 @@ On a board connected to Wi-Fi, use
 
 ## Demo
 
-Tilt the board to move the dot. **A** toggles the guide marks, **B** cycles
+Hold the CoreMatrix with the USB port at the bottom and tilt it to move
+the dot in that direction. **A** toggles the guide marks, **B** cycles
 brightness, and **C** exits. At the REPL, Ctrl-C also stops the demo.
 Run `corematrix_demo.run(frames=30)` for a short run that returns to the REPL.
 

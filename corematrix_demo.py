@@ -41,10 +41,9 @@ def run(*, frames=None, delay_ms=40):
                 display.brightness(brightness)
 
             ax, ay, _ = board.imu.accel()
-            # M5Unified maps board X/Y to raw +Y/-X. With the SD edge down,
-            # board X points down, board Y right; gravity opposes acceleration.
-            x = min(14, max(0, round(7 + ax * 7)))
-            y = min(14, max(0, round(7 - ay * 7)))
+            # Rotate the swapped IMU axes into display coordinates, USB edge down.
+            x = min(14, max(0, round(7 - ay * 7)))
+            y = min(14, max(0, round(7 - ax * 7)))
             display.fill(0)
             if guide:
                 display.pixel(7, 0, 1)
